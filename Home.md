@@ -1,1 +1,1 @@
-Welcome to the public wiki!
+Welcome to the public wiki for Xieon's Gaming Corner - Specifically the Public Repository on the [ XGC GitHub Organization](https://github.com/Xieons-Gaming-Corner/public)
