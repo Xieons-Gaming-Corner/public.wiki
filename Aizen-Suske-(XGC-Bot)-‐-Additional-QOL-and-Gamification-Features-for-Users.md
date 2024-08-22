@@ -17,12 +17,12 @@ I enjoy gaming with this community, so my bots often have additional features. F
 ## 🏆 Points and Rewards
 You can trade the points you earn for special Pokémon from Aizen's owners. You can also check your score, point balance, high score, and the overall leaderboard. While these features are not yet public, I will enable them soon. Here’s an example of the leaderboard.
 
-```- **Top Scores:**
-  - prince sidon - 76
-  - batteries - 45
-  - bryan - 44
-  - nick - 40
-  - jacob - 39```
+> **Top Scores:**
+>   - prince sidon - 76
+>   - batteries - 45
+>   - bryan - 44
+>   - nick - 40
+>   - jacob - 39``
 # 
 ---
 
