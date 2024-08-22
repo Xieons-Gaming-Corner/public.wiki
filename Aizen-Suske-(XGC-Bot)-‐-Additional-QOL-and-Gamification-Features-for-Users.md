@@ -23,7 +23,7 @@ You can trade the points you earn for special Pokémon from Aizen's owners. You 
   - bryan - 44
   - nick - 40
   - jacob - 39```
-
+# 
 ---
 
 ## 📊 Bot Instance Stats
